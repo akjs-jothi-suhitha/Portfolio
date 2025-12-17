@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    background: #0a3d62;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #82ccdd;
+}
+
+/* Home */
+.home {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #dff9fb;
+}
+
+.home h1 {
+    font-size: 2.8rem;
+    color: #0a3d62;
+}
+
+.home p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* Sections */
+.section {
+    padding: 60px 80px;
+}
+
+.section h2 {
+    color: #0a3d62;
+    margin-bottom: 20px;
+}
+
+/* Skills */
+.skill-box {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.skill-box span {
+    background: #0a3d62;
+    color: #fff;
+    padding: 8px 15px;
+    margin: 8px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* Projects */
+.projects .project-card {
+    background: #f1f2f6;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    color: #0a3d62;
+    margin-bottom: 10px;
+}
+
+/* Contact */
+.contact a {
+    color: #0a3d62;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #0a3d62;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .section {
+        padding: 40px 20px;
+    }
+
+    .home h1 {
+        font-size: 2.2rem;
+    }
+}
